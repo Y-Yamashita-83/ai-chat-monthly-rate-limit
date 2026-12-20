@@ -1,0 +1,22 @@
+[project]
+name = "ai-chat-monthly-rate-limit"
+version = "0.1.0"
+description = "AI chat app with per-user monthly token usage limit (AgentCore Runtime + Strands Agents)"
+requires-python = ">=3.12"
+dependencies = [
+    "aws-cdk-lib>=2.279",
+    "constructs>=10",
+    "boto3[crt]",
+    "httpx",
+    "pyjwt",
+    "streamlit",
+    "strands-agents[anthropic]",
+    "bedrock-agentcore",
+]
+
+[dependency-groups]
+dev = ["pytest", "pytest-mock"]
+
+[tool.pytest.ini_options]
+pythonpath = ["agent", "frontend", "cdk", "."]
+testpaths = ["agent/tests", "frontend/tests", "cdk/tests"]

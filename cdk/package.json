@@ -1,0 +1,5 @@
+{
+  "name": "cdk-runner",
+  "private": true,
+  "devDependencies": { "aws-cdk": "^2.1100.0" }
+}

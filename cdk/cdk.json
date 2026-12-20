@@ -1,0 +1,7 @@
+{
+  "app": "../.venv/bin/python app.py",
+  "context": {
+    "host_name": "chat",
+    "model_id": "jp.anthropic.claude-haiku-4-5-20251001-v1:0"
+  }
+}

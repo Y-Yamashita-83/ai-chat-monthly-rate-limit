@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+cdk.out/
+node_modules/
+.env.test
+build/
+.pytest_cache/
+cdk.context.json
+*.har
