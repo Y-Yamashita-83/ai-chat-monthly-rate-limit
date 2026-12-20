@@ -106,6 +106,7 @@ uv run pytest scripts/integration_tests -p no:cacheprovider --rootdir=. -c /dev/
 
 - 使用量は呼び出し後に加算するため、最後の 1 回は上限を少し超えます (最大で 1 回分の入力 + `MAX_TOKENS`)。
 - NAT Gateway、ALB、Fargate は時間課金です。使わないときは削除してください。
+- このサンプルは動作確認用のため、AWS WAF を使っていません。アクセス制限は、ALB のセキュリティグループによる送信元 IP の制限と、Cognito 認証だけです。**本番環境で使う場合は、ALB に AWS WAF を導入することを推奨します。**
 - ログアウトボタンはありません。ユーザーを切り替えるときは、ブラウザのシークレットウィンドウを閉じて開き直すか、`chat.<ドメイン>` と Cognito ドメインの Cookie を削除してください。
 
 ## 削除
@@ -113,3 +114,7 @@ uv run pytest scripts/integration_tests -p no:cacheprovider --rootdir=. -c /dev/
 ```bash
 (cd cdk && npx cdk destroy --all)   # DynamoDB のデータも削除されます
 ```
+
+## ライセンス
+
+[MIT License](LICENSE)
